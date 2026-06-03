@@ -1,6 +1,6 @@
 # ¡Hola! Soy Andrés Arturo Carrero Martínez 👋
 
-Estudiante de **8vo semestre de Ingeniería de Sistemas** en la **Universidad del Norte**, Barranquilla. Apasionado por la infraestructura, el mundo de las redes y la arquitectura de software.
+Estudiante de **9no semestre de Ingeniería de Sistemas** en la **Universidad del Norte**, Barranquilla. Apasionado por la infraestructura, el mundo de las redes y la arquitectura de software.
 
 ---
 
